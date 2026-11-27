@@ -8,7 +8,7 @@ First offering of this design: **Spring 2027**, Tuesday/Thursday, 9:25 to 10:40 
 
 **Exams:** five, one after each unit. The exams for units 19 to 22 are given in class; the unit 23 exam is given in the final exam period. There is no final project (cut 2026-10-24). An exam can ask about anything assigned (the notebook, the pre-class demo and the pair activity) and assumes the activities were done, but everything it tests is material in the core notebooks.
 
-**Grade weights:** exams 80% (5 × 16%), pair activities 20%, practice quizzes 0% (ungraded).
+**Grade weights** (revised 2026-11-27): exams 77% (5 × 15.4%), reading checks 15%, pair activities 8%, practice quizzes 0% (ungraded).
 
 **Required reading, no graded take-home work** (decided 2026-10-24, revised 2026-11-15). Before each class that has a pair activity, students read that class's notebook and do its pre-class demo. A reading check at the start of class checks both. Nothing graded is done outside class: the reading check, the pair activity and the exams all happen in class. Videos, the cs377 reference notebooks and practice quizzes are optional.
 

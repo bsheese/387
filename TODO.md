@@ -1,12 +1,12 @@
 # 387 — repo-wide TODO
 
-Target: first offering of the redesign in **Spring 2027** (Tuesday/Thursday 9:25 to 10:40, 75 min, the same length as 377). Exams: five, one after each unit; units 19–22 in class (one class day each), unit 23 in the final exam period. Weights: exams 80 (5 × 16%), pairs 20, practice quizzes 0. No final project (cut 2026-10-24). No graded take-home work (decided 2026-10-24, revised 2026-11-15): the day's notebook is required reading before each class with a pair activity, and an in-class reading check checks it; videos and practice quizzes are optional.
+Target: first offering of the redesign in **Spring 2027** (Tuesday/Thursday 9:25 to 10:40, 75 min, the same length as 377). Exams: five, one after each unit; units 19–22 in class (one class day each), unit 23 in the final exam period. Weights (revised 2026-11-27): exams 77 (5 × 15.4%), reading checks 15, pairs 8, practice quizzes 0. No final project (cut 2026-10-24). No graded take-home work (decided 2026-10-24, revised 2026-11-15): the day's notebook is required reading before each class with a pair activity, and an in-class reading check checks it; videos and practice quizzes are optional.
 Plan: `PROPOSAL.md`. Map: `COURSE_MAP.md`. Module-level tasks are in each module's `TODO.md`.
 
 Note: `TODO.md` files are tracked in git (removed from `.gitignore` on 2026-10-24).
 
 ## Decide
-- [x] **Grade weights** (decided 2026-10-24): exams 80 (5 × 16%), pair activities 20, practice quizzes 0.
+- [x] **Grade weights** (decided 2026-10-24, revised 2026-11-27): exams 77 (5 × 15.4%), reading checks 15, pairs 8, practice quizzes 0. Set on Canvas as weighted groups Exams 20904, Pair Activities 21230, Reading Checks 21231.
 - [x] **Check the session budget against the Spring 2027 calendar** (done 2026-11-15: 28 Tuesday/Thursday meetings, Jan 7 to Apr 20; spring recess removes Mar 9 and 11; finals Apr 23 to 28. Resolved by keeping one review day instead of three; the dated layout is in `REVISION_PLAN.md`. Still to confirm: the unit 23 exam's final-exam slot.) Original item: (break week, holidays, actual class-day count). Draft in `COURSE_MAP.md`: 26 teaching days + 4 in-class exam days; the unit 23 exam is in the final exam period. Unit 19 has 6 teaching days (19_0 gets 2), so unit 23 drops to 6.
 - [x] Unit 23 exam: in the final exam period (decided 2026-10-24); unit 23 gets 7 teaching days.
 - [ ] Proposal says "Units 21–24 need to be written". With the project cut and Fashion-MNIST moved, the writing list is: 19_0, 19_1 (trim + dataset swaps), 21_0_2 and 21_1 (move to Fashion-MNIST), 22, 23, plus the 20_0 math rewrite. Confirm.
@@ -83,5 +83,5 @@ Suggested order: schedule (1, 3) → on-ramp (2) → the rest.
 - [x] "If you've taken calculus" collapsible-box convention: `<details><summary><b>If you've taken calculus</b></summary> ... </details>` (first used in 20_0_1)
 - [ ] Glossary per module (377 convention); one course-wide glossary?
 - [ ] Canvas: create `canvas/courses/387/terms/s27/` (doctor.py → dates.yaml, modules), one module per unit, 5 exams (units 19–22 in class; unit 23 in the final exam period), weekly pair-activity New Quizzes
-- [ ] Syllabus: prereqs (377, or CS 128 C- + CS/MATH 136), weights (exams 80 = 5 × 16%, pairs 20, practice quizzes 0), free materials list
+- [ ] Syllabus: prereqs (377, or CS 128 C- + CS/MATH 136), weights (exams 77 (5 × 15.4%), reading checks 15, pairs 8, practice quizzes 0), free materials list
 - [ ] Interactive companion decks in `interactive/` for nudge test, convolution, attention? (registry `sourceUnit` → 387 units)
