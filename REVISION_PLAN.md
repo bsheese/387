@@ -379,7 +379,22 @@ When the app is built, its screens should use precomputed data exported from the
 
   Sources are in `canvas/private/387_unit21/` and `canvas/private/387_unit22/`.
 - **Still to do by hand in Canvas:** LockDown on the two exams, publishing, the reading checks, and clicking through the CNN Explainer walkthrough (22_0_1) in a real browser.
-- **Unit 23** is next.
+
+**Unit 23 is drafted, reviewed and posted** (2026-11-27).
+
+- **Notebook changes:**
+  - 23_0_1: a new opening that runs the sentiment and fill-mask pipelines as black boxes; `MAX_LENGTH` exposed; the second tokenizer warning explained; the mask reference to 23_1 removed.
+  - 23_0_2: the PCA picture is cut; the "269" neighbor is explained; the closing promise of a 23_2 comparison is replaced.
+  - 23_1_1: cut to five sections (one token by hand, every token at once, what real models compare, the cost of long texts, the "it" experiment). Queries, keys, values and heads are named in Section 3, and one closing sentence says GPT-2 attends only to earlier tokens, for the Transformer Explainer walkthrough. The old claim that much weight goes to the final period was wrong and is removed.
+  - 23_2_1: zero-shot classification is cut.
+  - 23_2_2: students no longer run the fine-tuning. `RUN_FINE_TUNING = False` loads the instructor's run from `data/imdb_distilbert_history.csv` and `data/imdb_distilbert_test_probs.csv` (both models' test probabilities), made in `venv-colab` on 2026-11-27 and identical to the earlier saved run. The notebook now runs in seconds on a CPU.
+  - 23_3_1: self-supervised learning is named, top-p is one sentence, and a top-k cell with `TOP_K` and `TEMPERATURE` is added. Re-run in `venv-colab`; every earlier output was identical.
+  - 23_3_2: Section 5 (memorization and contamination) is cut. Re-run in `venv-colab`, SmolLM2 refused the original invented question, so it is reworded to one that invents an answer in both environments, and the multiple-choice text is rewritten from the new run (4 and 1 of 10).
+- **Activities, walkthroughs and exam** are in `canvas/private/387_unit23/`. The 23_1_1 walkthrough uses Transformer Explainer, written from its source on GitHub. The exam has 8 items, 75 points and 724 prompt words (unit 21: 680).
+- **Review.** A blind review found eight issues, the most serious in the Transformer Explainer walkthrough (the row for "it" can't change when words are added after it). All were fixed (that folder's `BLIND_REVIEW.md`).
+- **Canvas.** Posted to course 10614, unpublished: module 50226 (Unit 23: Language), pair activities 89940 to 89946 (group 21230, dated Mar 30 to Apr 20), exam 89947 (group 20904, undated until its final-exam slot is confirmed).
+- **Still to do:** push `data/imdb_distilbert_*.csv` with the notebooks; LockDown on the exam; publishing; the reading checks; clicking through the Transformer Explainer walkthrough in a desktop browser; D5 to D7 in real Colab, including whether SmolLM2's answers in 23_3_2 still match Colab's versions in January.
+- **Not written, by decision:** the unit 23 outlines, glossaries and practice quizzes (a later pass).
 
 Each class produces:
 

@@ -63,3 +63,13 @@ research use.
 **Source and license.** O. M. Parkhi, A. Vedaldi, A. Zisserman and C. V. Jawahar,
 "Cats and Dogs," CVPR 2012. The dataset is licensed CC BY-SA 4.0, and these
 derived files are shared under the same license.
+
+`imdb_distilbert_history.csv` and `imdb_distilbert_test_probs.csv` (made by running 23_2_2
+with `RUN_FINE_TUNING = True`, which writes them as `my_imdb_distilbert_history.csv` and
+`my_imdb_distilbert_test_probs.csv`; copy them here without the prefix): the training log of the
+two-epoch fine-tuning run (`epoch`, `training_loss`, `validation_accuracy`, `seconds`) and, for each of
+the 2,000 test reviews in file order, the probability of "positive" from the fine-tuned DistilBERT
+(`fine_tuned`) and from the ready-made SST-2 model (`ready_made`), rounded to 6 decimals. Made on
+2026-11-27 on a laptop CPU in `venv-colab` (torch 2.11, transformers 5.22), seed 0; the results
+matched the earlier saved run of the notebook exactly. With `RUN_FINE_TUNING = False` (the default)
+23_2_2 reads these instead of training.

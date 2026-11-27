@@ -63,7 +63,7 @@ KEEP_OUTPUTS = {
     "22_images/22_0_Convolution_and_CNNs/22_0_2_First_CNN.ipynb",
     "22_images/22_1_Transfer_Learning/22_1_1_Transfer_Learning.ipynb",
     "22_images/22_1_Transfer_Learning/22_1_2_What_CNNs_Get_Wrong.ipynb",
-    # 23_2_2: fine-tuning takes about two hours on a CPU. 23_3: sampled and generated text the markdown describes.
+    # 23_2_2: shows the saved fine-tuning run (data/imdb_distilbert_*.csv). 23_3: sampled and generated text the markdown describes.
     "23_language/23_2_Pretrained_Transformers/23_2_2_Fine_Tuning_DistilBERT.ipynb",
     "23_language/23_3_Generation_and_Limits/23_3_1_Text_Generation.ipynb",
     "23_language/23_3_Generation_and_Limits/23_3_2_What_LLMs_Get_Wrong.ipynb",

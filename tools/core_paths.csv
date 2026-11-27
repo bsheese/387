@@ -17,8 +17,8 @@ class,notebook,pair_sections,required,extra_credit
 22_1_2,22_images/22_1_Transfer_Learning/22_1_2_What_CNNs_Get_Wrong.ipynb,S1 S2 S3,6,2
 23_0_1,23_language/23_0_Tokens_and_Embeddings/23_0_1_Tokens.ipynb,S2 S3 S4 S5 S6 S7,6,2
 23_0_2,23_language/23_0_Tokens_and_Embeddings/23_0_2_Embeddings.ipynb,S2 S3 S4,6,2
-23_1_1,23_language/23_1_Attention/23_1_1_Attention_by_Hand.ipynb,S1 S2 S7,6,2
+23_1_1,23_language/23_1_Attention/23_1_1_Attention_by_Hand.ipynb,S1 S2 S3 S4 S5,6,2
 23_2_1,23_language/23_2_Pretrained_Transformers/23_2_1_Using_Pretrained_Models.ipynb,S1 S3 S4,6,2
 23_2_2,23_language/23_2_Pretrained_Transformers/23_2_2_Fine_Tuning_DistilBERT.ipynb,S1 S5 S6,6,2
 23_3_1,23_language/23_3_Generation_and_Limits/23_3_1_Text_Generation.ipynb,S1 S3 S4 S5,6,2
-23_3_2,23_language/23_3_Generation_and_Limits/23_3_2_What_LLMs_Get_Wrong.ipynb,S1 S2 S3 S4 S6,6,2
+23_3_2,23_language/23_3_Generation_and_Limits/23_3_2_What_LLMs_Get_Wrong.ipynb,S1 S2 S3 S4 S5,6,2
