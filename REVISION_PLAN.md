@@ -362,6 +362,25 @@ When the app is built, its screens should use precomputed data exported from the
   Unit 19 sources are in `canvas/private/387_unit19/` and unit 20 sources in `canvas/private/387_unit20/`.
 - **Still to do by hand in Canvas:** LockDown on the two exams, publishing, and the reading checks.
 
+**Units 21 and 22 are drafted, reviewed and posted** (drafted 2026-11-19, posted 2026-11-27).
+
+- **Notebook changes:**
+  - 21_0_1: the Adam-against-SGD section is cut, and a seeded first batch, a one-step demo and a per-epoch table are added.
+  - 21_1_1: weight decay is cut, and the dropout and more-data results are reworded from the five-seed check.
+  - 22_0_1: stride and the output-size formula are cut.
+  - 22_0_2: rebuilt without batch norm or the augmentation run; re-run in `venv-colab` on 2026-11-27.
+  - 22_1_1: batch norm is one sentence.
+  - 22_1_2: adversarial examples are cut.
+- **Reviews.** Both units were blind-reviewed and the findings fixed (each folder's `BLIND_REVIEW.md`). The unit 22 exam was cut as the review suggested but is still about 1,050 words of prompts, against 680 for units 19 and 21; most of that is code and printouts.
+- **Canvas.** Posted to course 10614, unpublished and with dates:
+  - modules 50224 (Unit 21: Training) and 50225 (Unit 22: Images)
+  - pair activities 89915 and 89916 (unit 21) and 89918 to 89921 (unit 22)
+  - exams 89917 (Feb 25) and 89922 (Mar 25)
+
+  Sources are in `canvas/private/387_unit21/` and `canvas/private/387_unit22/`.
+- **Still to do by hand in Canvas:** LockDown on the two exams, publishing, the reading checks, and clicking through the CNN Explainer walkthrough (22_0_1) in a real browser.
+- **Unit 23** is next.
+
 Each class produces:
 
 - the revised notebook
