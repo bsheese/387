@@ -17,7 +17,9 @@ Updated 2026-11-27 to match `REVISION_PLAN.md` (version 7), which is the working
   | 22 | 50225 | 89918 to 89921 | 89922 (Mar 25) | `canvas/private/387_unit22/` |
   | 23 | 50226 | 89940 to 89946 | 89947 (undated) | `canvas/private/387_unit23/` |
 
-  The 15 paper reading checks for units 19 to 22 exist on Canvas as unpublished, dated On Paper assignments; their content isn't written yet.
+  All 22 paper reading checks (6 true/false items each) are written and posted, unpublished and dated: an On Paper assignment
+  in each class's module (89923 to 89937 for units 19 to 22, 89948 to 89954 for unit 23), followed by an unpublished link to its
+  print copy, a Google Doc in Drive folder "DS387 Reading Checks". Source: `canvas/private/387_reading_checks/rc_387.py`.
 - **Pushed** 2026-11-27: `public/387` main (`712ac09`) and the canvas branch `125-end-of-term-revamp` (`6d9b47c`).
 
 ## To do
@@ -32,7 +34,7 @@ Updated 2026-11-27 to match `REVISION_PLAN.md` (version 7), which is the working
 
 ### Canvas, by hand
 - [ ] LockDown on all five exams.
-- [ ] Write the reading checks (Google Doc per check: page 1 the check, page 2 the key) and link each from its On Paper assignment. Unit 23's reading-check assignments are not created yet.
+- [ ] Read through the 22 reading checks and their keys (`canvas/private/387_reading_checks/drafts/`) before they are printed.
 - [ ] Click through the CNN Explainer walkthrough (22_0_1) and the Transformer Explainer walkthrough (23_1_1) in a desktop browser. Each explainer walkthrough should note the tool's version and date and have a screenshot fallback.
 - [ ] Date the unit 23 exam (89947) once the registrar's spring final exam schedule is out.
 - [ ] Publish modules, pages, activities and exams.
