@@ -33,7 +33,7 @@ Updated 2026-11-27 to match `REVISION_PLAN.md` (version 7), which is the working
 - [ ] January 2027: run `tools/colab_check.ipynb` on a T4, rebuild `venv-colab/` from the versions it reports, and re-pin `requirements.txt` (with transformers and datasets).
 
 ### Canvas, by hand
-- [ ] LockDown on all five exams.
+- [x] LockDown on all five exams (required in the Respondus dashboard 2026-11-27; Monitor not used).
 - [ ] Read through the 22 reading checks and their keys (`canvas/private/387_reading_checks/drafts/`) before they are printed.
 - [ ] Click through the CNN Explainer walkthrough (22_0_1) and the Transformer Explainer walkthrough (23_1_1) in a desktop browser. Each explainer walkthrough should note the tool's version and date and have a screenshot fallback.
 - [ ] Date the unit 23 exam (89947) once the registrar's spring final exam schedule is out.
