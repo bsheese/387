@@ -40,6 +40,8 @@ Updated 2026-11-27 to match `REVISION_PLAN.md` (version 7), which is the working
 - [ ] Publish modules, pages, activities and exams.
 - [ ] Syllabus: prerequisites (377, or CS 128 C- + CS/MATH 136), weights, free materials list.
 
+- [x] Grading split into halves (2026-12-15, matching the syllabus): Reading Checks, First Half 21231 (15%, drop 2, 13 items), Second Half 21428 (15%, drop 2, 9 items); Pair Activities, First Half 21230 (10%, drop 2, 14 items), Second Half 21429 (10%, drop 2, 9 items); Exams 20904 50%. Items placed by due date (before Mar 8 is first half). Attendance group 21430 (0%) with seven unpublished, omitted, manually posted columns: Flex Credits, First Half 91722 and Second Half 91723 (2 points each), Attendance with Flex Credits Applied, First Half 91724 and Second Half 91725, Attendance Penalty, First Half 91726 and Second Half 91727, Attendance Penalty to Final Course Grade 91728. Publish them before entering grades.
+
 ### Planning
 - [ ] Review day (Tue Mar 23): content is Brad's to plan. It is also the most likely home for the debugging material (shape and device errors, NaN loss, seeds, reading a stack trace).
 - [ ] Ethics: tie each unit's ethics item (`COURSE_MAP.md`, Ethics Thread) to a pair activity so it gets class time.
