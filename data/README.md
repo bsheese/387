@@ -10,10 +10,10 @@ only works in Colab once the files it uses have been pushed.
 |---|---|---|---|
 | `pets4.zip` | `make_pets4.py` | 19_0_1, 19_0_2 | Birman, Ragdoll, basset hound and beagle: 100 train, 50 val and 50 test photos per breed, shorter side shrunk to 256 px. `other/` has 10 photos of breeds outside the four (Siamese, Persian, pug, samoyed, keeshond). |
 | `pets4_splits.csv` | `group_pets4.py` | `make_pets4.py` | One row per photo (800): `file`, `breed`, `group` (photos judged to be the same animal share a group), `original_split` (the first, purely random split) and `split` (the one used). Every group is in a single split, so validation and test photos show animals the model never trained on. |
-| `pets4_head.pt` | running 19_0_1 (`my_pets4_head.pt`) | 19_0_1 (shortcut), 19_0_2 | `state_dict` of the trained last layer, `nn.Linear(512, 4)`. Put it on an ImageNet-pretrained ResNet-18 kept in `eval()` mode to rebuild the model. |
+| `pets4_head.pt` | running 19_0_1 (`my_pets4_head.pt`) | 19_0_1 (shortcut), 19_0_2, 19_1_3, 19_1_4 | `state_dict` of the trained last layer, `nn.Linear(512, 4)`. Put it on an ImageNet-pretrained ResNet-18 kept in `eval()` mode to rebuild the model. |
 | `pets4_history.csv` | running 19_0_1 (`my_pets4_history.csv`) | 19_1_1 | Training loss, training accuracy and validation accuracy after each of the 8 epochs. |
 | `pets4_predictions.csv` | running 19_0_2 | 19_1 | One row per photo (800): `file`, `split`, `breed`, `predicted`, `score_<breed>` (the four raw scores) and `prob_<breed>` (softmax of the scores). |
-| `pets4_features.npz` | running 19_0_2 | 19_1_3 | `features` (800 × 512 float32, the ResNet-18 output before the last layer), with `filename`, `split` and `breed` for each row, in the same order as `pets4_predictions.csv`. |
+| `pets4_features.npz` | running 19_0_2 | 19_1_3, 19_1_4 | `features` (800 × 512 float32, the ResNet-18 output before the last layer), with `filename`, `split` and `breed` for each row, in the same order as `pets4_predictions.csv`. |
 
 The last four files must come from the same run, and the 19_0 notebooks'
 saved outputs show that run. If you change 19_0_1 or 19_0_2, re-execute

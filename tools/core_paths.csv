@@ -4,7 +4,7 @@ class,notebook,pair_sections,required,extra_credit
 19_1_1,19_onramp/19_1_ML_Foundations/19_1_1_Is_It_Any_Good.ipynb,S1 S2 S3 S5,5,2
 19_1_2,19_onramp/19_1_ML_Foundations/19_1_2_Confusion_Matrix.ipynb,S1 S2 S3,5,2
 19_1_3,19_onramp/19_1_ML_Foundations/19_1_3_One_Neuron.ipynb,S1 S2 S3,5,2
-19_1_4,19_onramp/19_1_ML_Foundations/19_1_4_Softmax_and_the_Loss.ipynb,S1 S2,5,2
+19_1_4,19_onramp/19_1_ML_Foundations/19_1_4_Softmax_and_the_Loss.ipynb,S1 S2 S3,5,2
 19_1_5,19_onramp/19_1_ML_Foundations/19_1_5_What_One_Neuron_Cant_Do.ipynb,S1 S2,5,2
 20_0_1,20_how_networks_learn/20_0_PyTorch_Basics/20_0_1_Autograd.ipynb,S1 S2 S3 S5,6,2
 20_0_2,20_how_networks_learn/20_0_PyTorch_Basics/20_0_2_Gradient_Descent.ipynb,S1 S2 S3 S4 S5 S6,6,2

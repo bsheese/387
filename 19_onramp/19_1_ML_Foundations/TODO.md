@@ -4,6 +4,8 @@
 
 **Restructured 2026-11-15 (`REVISION_PLAN.md` step B):** 19_1_4 was split in two. `19_1_4_Softmax_and_the_Loss.ipynb` keeps Sections 1 and 2 (softmax, the loss), and the new `19_1_5_What_One_Neuron_Cant_Do.ipynb` holds XOR and the hidden layer as its Sections 1 and 2, with a new opening and setup cell. The on-ramp is now five classes. The topic cuts for this module (19_1_1's 30-versions experiment and Baseline 3, 19_1_2's Section 4, the sigmoid aside in 19_1_4) are step D work and haven't been made yet.
 
+**Moved 2026-12-19:** scoring all 800 photos at once (`features @ W.T + bias`, the transpose, broadcasting and the `features @ W` error) went from the end of 19_1_3 to a new Section 1 of 19_1_4, because 19_1_3 was the heaviest reading in the unit. 19_1_4's softmax and loss sections are now Sections 2 and 3. `tools/make_shape_rule_figure.py` draws one figure for each notebook. The outline and glossary still describe the old layout (later pass).
+
 Decided 2026-10-24: **teach the on-ramp through the week-1 image model.** Every session works on the Pets model from 19_0: its predictions, probabilities, training curves and cached features. Newcomers learn the ML basics on something they just built. 377 graduates recognize the ideas but see them on new material instead of redoing Titanic and penguins.
 
 The trimmed 377 notebooks are **not** class time. Since the only required reading is each class's own notebook, they're optional reference for newcomers who want more (link the cs377 sources from each notebook's header).

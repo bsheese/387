@@ -85,7 +85,7 @@ The autoencoder and diffusion notebooks (formerly 22_2) are in `extras/` as opti
 | NumPy arrays (as needed) | 19_1, inside each class | 20_0_1 (tensors as arrays that track how they were computed) |
 | Baseline, three-way split, overfitting | 19_1_1 (on the Pets model) | 21_0_1 (validation set, loss curves), 21_1_1 |
 | Confusion matrix, precision and recall | 19_1_2 (on the Pets model) | 21_0_1, every later evaluation |
-| Sigmoid, weighted sum, one neuron, matrix shapes | 19_1_3 (the Pets model's last layer) | 20_1_1 (`nn.Linear` + sigmoid) |
+| Sigmoid, weighted sum, one neuron, matrix shapes | 19_1_3 (the Pets model's last layer, one photo) | 19_1_4 (all photos at once, the transpose), 20_1_1 (`nn.Linear` + sigmoid) |
 | Softmax | 19_1_4 (Pets breed scores) | 21_0_1 (`CrossEntropyLoss` on logits), 23_1 (attention weights), 23_3 (temperature) |
 | Cross-entropy as "surprise" | 19_1_4 | 20_1_1 (BCE), 21_0_1 (`nn.CrossEntropyLoss`), 23_3 (next-token loss) |
 | XOR limit, hidden layer | 19_1_5 (XOR toy) | 20_1_1 (XORNet learns it) |

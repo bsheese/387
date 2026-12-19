@@ -73,12 +73,12 @@ A 75-minute class (Tuesday and Thursday, 9:25 to 10:40) has two parts:
 
 | Part | Minutes |
 |---|---|
-| Reading check, on paper, handed out as class starts | 3 |
-| Pair activity, including opening the notebook and submitting | 72 |
+| Reading check, on paper, handed out as class starts | set by the instructor |
+| Pair activity, including opening the notebook and submitting | 70 |
 
-At 12 minutes per question, 72 minutes allows 6 required questions, which is exactly what four in five 377 pairs finished in the same window. The plan uses:
+Revised 2026-12-19: activities are sized for the whole period minus five minutes (70 minutes). At 12 minutes per question that is just under 6 required questions, and the median 377 pair submitted 6 after about 70 minutes. The plan uses:
 
-- **Unit 19: 5 required and 2 extra credit.** These are the first weeks of a new format, and many students are new to machine learning, so unit 19 keeps about 12 minutes of margin.
+- **Unit 19: 5 required and 2 extra credit.** These are the first weeks of a new format, and many students are new to machine learning, so unit 19 keeps about 10 minutes of margin.
 - **Units 20 to 23: 6 required and 2 extra credit by default,** confirmed or reduced to 5 by the measurement of the first six classes (see Checks).
 - **The first class: 3 required and 2 extra credit.** It has no reading check and no pre-class demo, because nothing can be assigned before it, and it includes the course introduction and Colab setup. Its Pair path is also the largest in the course (1,910 words after trims), all of it read in class.
 

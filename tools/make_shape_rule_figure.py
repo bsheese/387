@@ -1,15 +1,16 @@
-"""Draw the matrix multiplication shape-rule figure used in 19_1_3 Section 4.
+"""Draw the two matrix multiplication shape-rule figures: one photo (19_1_3 Section 4) and all 800 photos (19_1_4 Section 1).
 
 Run from the repo root with the local venv:
     venv/bin/python tools/make_shape_rule_figure.py
 
-The figure shows shapes only (no data values), so it doesn't depend on data/.
+The figures show shapes only (no data values), so they don't depend on data/.
 Colors match tools/make_pets_pipeline_figure.py.
 """
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, Rectangle
 
-OUT = '19_onramp/19_1_ML_Foundations/figures/19_1_3_shape_rule.png'
+OUT_ONE = '19_onramp/19_1_ML_Foundations/figures/19_1_3_shape_rule.png'
+OUT_ALL = '19_onramp/19_1_ML_Foundations/figures/19_1_4_all_photos.png'
 
 INNER = '#2f5d8a'      # inner sizes: must match
 OUTER = '#c0621a'      # outer sizes: the result's shape
@@ -19,11 +20,17 @@ PLAIN, EDGE = '#f2f2f2', '#666666'
 INK, MUTED, BAD = '#222222', '#666666', '#b3261e'
 BREEDS = ['Birman', 'Ragdoll', 'basset hound', 'beagle']
 
-fig, ax = plt.subplots(figsize=(16, 7.4))
-ax.set_xlim(-3, 87)
-ax.set_ylim(-5.5, 42)
-ax.set_aspect('equal')
-ax.axis('off')
+
+def canvas(xlim, ylim):
+    """A blank figure at a fixed scale, so text has the same size relative to the shapes in both."""
+    fig, ax = plt.subplots(figsize=((xlim[1] - xlim[0]) * 0.178, (ylim[1] - ylim[0]) * 0.178))
+    ax.set_xlim(*xlim)
+    ax.set_ylim(*ylim)
+    ax.set_aspect('equal')
+    ax.axis('off')
+    return fig, ax
+
+
 CELL = 1.3      # height of one row (or width of one column) for the size-4 sides
 INNER_LEN = 16  # drawn length of every size-512 side, so matching sides look equal
 TOP = 30
@@ -67,8 +74,14 @@ def match_bracket(span_a, span_b, y, text, color):
     label((xa + xb) / 2, y - 0.9, text, color=color, size=10.5)
 
 
-# ================= Panel A: one photo, W @ x =================
-label(18, 40, 'One photo:  W @ x', size=14, weight='bold')
+def legend(x_center, y):
+    colored_line(x_center, y, [('blue', INNER), (': inner sizes, must be equal.   ', INK),
+                               ('orange', OUTER), (": outer sizes, the result's shape.", INK)], size=10)
+
+
+# ================= Figure 1: one photo, W @ x =================
+fig, ax = canvas((-3, 45), (0, 37))
+label(18, 35, 'One photo:  W @ x', size=14, weight='bold')
 
 # W: 4 rows x 512 columns
 wx, wy = 6, TOP - 4 * CELL
@@ -110,11 +123,15 @@ ax.add_patch(FancyArrowPatch((22.4, TOP - 0.5 * CELL), (rx - 0.1, TOP - 0.5 * CE
                              connectionstyle='arc3,rad=-0.35', arrowstyle='-|>', mutation_scale=14,
                              color=HILITE_EDGE, lw=1.4, zorder=3))
 
-spans = colored_line(18, 5.5, [('(', INK), ('4', OUTER), (', ', INK), ('512', INNER), (')  @  (', INK),
+spans = colored_line(18, 8.5, [('(', INK), ('4', OUTER), (', ', INK), ('512', INNER), (')  @  (', INK),
                                ('512', INNER), (',)  →  (', INK), ('4', OUTER), (',)', INK)])
-match_bracket(spans[3], spans[5], 3.9, 'inner sizes match', INNER)
+match_bracket(spans[3], spans[5], 6.9, 'inner sizes match', INNER)
+legend(18, 2.6)
+fig.savefig(OUT_ONE, dpi=150, bbox_inches='tight', facecolor='white')
+print('wrote', OUT_ONE)
 
-# ================= Panel B: 800 photos, features @ W.T =================
+# ================= Figure 2: 800 photos, features @ W.T =================
+fig, ax = canvas((39, 93), (-8, 42))
 label(64, 40, '800 photos at once:  features @ W.T', size=14, weight='bold')
 
 fx, fh = 47, 22
@@ -156,25 +173,22 @@ for k, name in enumerate(BREEDS):
     ax.text(ox + (k + 0.5) * CELL, TOP + 0.4, name, rotation=60, fontsize=9.5, ha='left', va='bottom',
             color=INK, weight='bold' if k == 0 else 'normal')
 label(ox + 2 * CELL, TOP - fh - 1.1, 'result', size=11.5, weight='bold')
-label(ox + 4 * CELL + 0.6, TOP - fh / 2, '800 rows, 4 columns', color=OUTER, size=10.5, rotation=90)
+label(ox + 4 * CELL + 1.1, TOP - fh / 2, '800 rows, 4 columns', color=OUTER, size=10.5, rotation=90)
 label(ox + 4 * CELL + 0.6, TOP - 0.5 * CELL, "← photo 0's\n    Birman score", size=9.5, ha='left')
 
 label(fx + INNER_LEN / 2, 17,
       "each cell of the result\ncombines one row\nof features with one\ncolumn of W.T",
       size=10, color=MUTED)
 
-spans = colored_line(66, 5.5, [('(', INK), ('800', OUTER), (', ', INK), ('512', INNER), (')  @  (', INK),
+spans = colored_line(64, 3.0, [('(', INK), ('800', OUTER), (', ', INK), ('512', INNER), (')  @  (', INK),
                                ('512', INNER), (', ', INK), ('4', OUTER), (')  →  (', INK), ('800', OUTER),
                                (', ', INK), ('4', OUTER), (')', INK)])
-match_bracket(spans[3], spans[5], 3.9, 'inner sizes match', INNER)
+match_bracket(spans[3], spans[5], 1.4, 'inner sizes match', INNER)
 
 # the failing order
-colored_line(42, -1.4, [('The other order, features @ W:  (800, ', INK), ('512', BAD), (')  @  (', INK),
-                        ('4', BAD), (', 512)  →  ', INK), ('error: the inner sizes 512 and 4 differ', BAD)], size=12)
+colored_line(64, -3.2, [('features @ W:  (800, ', INK), ('512', BAD), (')  @  (', INK),
+                        ('4', BAD), (', 512)  →  ', INK), ('error: 512 and 4 differ', BAD)], size=12)
+legend(64, -6.4)
 
-# legend
-colored_line(42, -4.6, [('blue', INNER), (': inner sizes, which must be equal.     ', INK),
-                        ('orange', OUTER), (": outer sizes, which give the result's shape.", INK)], size=11)
-
-fig.savefig(OUT, dpi=150, bbox_inches='tight', facecolor='white')
-print('wrote', OUT)
+fig.savefig(OUT_ALL, dpi=150, bbox_inches='tight', facecolor='white')
+print('wrote', OUT_ALL)
