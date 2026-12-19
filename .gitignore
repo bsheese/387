@@ -226,5 +226,8 @@ _site/
 # Colab-matched venv for number checks (REVISION_PLAN.md step A5)
 venv-colab/
 
-# Unit 19 planning notes: kept locally, not in the public repo
-19_onramp/**/TODO.md
+# Planning files: kept locally, not in the public repo
+TODO.md
+/REVISION_PLAN.md
+/PROPOSAL.md
+/COURSE_MAP.md
