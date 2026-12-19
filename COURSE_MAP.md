@@ -72,7 +72,7 @@ The autoencoder and diffusion notebooks (formerly 22_2) are in `extras/` as opti
 
 **Sequencing notes.**
 - 19_0 is deliberately a black box: students fine-tune a pretrained model before they know what a weight is, and 19_0_2 points forward to the units that open it up.
-- 19_1 runs entirely on 19_0's saved predictions and cached features. The Pets course copy (`data/pets4_*`) is frozen; see the 19_0 TODO.
+- 19_1 runs entirely on 19_0's saved predictions and cached features. The Pets course copy (`data/pets4_*`) is frozen.
 - 22_1 opens up the black box from 19_0, on the same Pets data. 23_2 does the same thing for text.
 - 21 must come before 22: 22_0 reuses unit 21's Fashion-MNIST MLP and training loop, and swaps in a CNN on the same data.
 - 23_3 (generation) is tested by reading and reasoning only.
@@ -120,5 +120,5 @@ The autoencoder and diffusion notebooks (formerly 22_2) are in `extras/` as opti
 - **Saved outputs are decided notebook by notebook** (unlike 377, which commits none). `smoke_test.py` lists the notebooks that keep them in `KEEP_OUTPUTS` and skips `extras/`.
 - `tools/check_core.py` measures each class's Pair path against the time budget, from `tools/core_paths.csv`. `venv-colab/` is a venv on Colab's library versions for number checks (`tools/requirements-colab.txt`).
 - Colab badges point at `github.com/bsheese/387`. They must be updated by hand whenever a file moves.
-- `TODO.md` files are tracked. `CLAUDE.md` and `AGENTS.md` are gitignored.
+- `TODO.md` files are tracked, except unit 19's, which are kept out of the public repo. `CLAUDE.md` and `AGENTS.md` are gitignored.
 - Not yet ported from 377: the quiz site. See the top-level `TODO.md`.
